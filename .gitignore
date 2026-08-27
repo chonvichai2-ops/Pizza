@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+dist
+dist-ssr
+
+# local env files
+.env
+.env.local
+.env.*.local
+
+# editor / os
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*
